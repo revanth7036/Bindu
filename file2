@@ -1,0 +1,7 @@
+const fs = require('fs');
+const [name, ageStr] = fs
+    .readFileSync(0, "utf8")
+    .trim()
+    .split('\n');
+const age = parseInt(ageStr, 10);
+console.log(`Hello, ${name}! You are ${age} years old.`);
